@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Next.js build output
+/.next/
+/out/
+/build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Runtime & local store data (auto-seeded cleanly)
+/data/trx-store.json
+/data/*.tmp
+
+# Environment variables
+.env
+.env*.local
+
+# Logs & misc
+npm-debug.log*
+.DS_Store
+*.pem
+.vercel

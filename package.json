@@ -1,0 +1,42 @@
+{
+  "name": "trx-hemp-v2",
+  "version": "1.0.0",
+  "description": "TRX Hemp Co. v2 — Full-stack Next.js App Router storefront (trxhempco.com) + Staff/POS Admin Dashboard",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jsocarras975-hub/trx-hemp-v2.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jsocarras975-hub/trx-hemp-v2/issues"
+  },
+  "homepage": "https://github.com/jsocarras975-hub/trx-hemp-v2#readme",
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "next": "^15.5.31",
+    "qrcode-generator": "^2.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/qrcode-generator": "^0.0.16",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.31",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3"
+  },
+  "private": true
+}
